@@ -47,7 +47,7 @@ How can one notice such a configuration is required ?
 
 This means these methods are called by your application.    
 Indeed some of them need a semantic definition:    
-* `Database.write` for methods reading or writing to the MS Access database          
+* `Database.write` for CRUD methods of this library           
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
@@ -127,13 +127,13 @@ TOBE :  add a screen-shot of Dashboard (violation test case)
 ## List of quality rules
 
 none defined, but the set of SQL injection rules will be further **enabled** thanks to this extension:   
-7742 - Avoid SQL injection  
-8420 - Avoid second order SQL injection  
-8490 - Avoid SQL injection through API requests  
-+ the 3 new rules with integer (since Security Analyzer v1.0.12-funcrel) :   
-1025058 - Avoid numeric user inputs in SQL queries  
-1025060 - Avoid second order numeric user inputs in SQL queries  
-1025062 - Avoid numeric user inputs in SQL queries through API requests  
+1. 7742 - Avoid SQL injection  
+1. 8420 - Avoid second order SQL injection  
+1. 8490 - Avoid SQL injection through API requests  
+and the 3 new rules with integer (since Security Analyzer v1.0.12-funcrel) :   
+1. 1025058 - Avoid numeric user inputs in SQL queries  
+1. 1025060 - Avoid second order numeric user inputs in SQL queries  
+1. 1025062 - Avoid numeric user inputs in SQL queries through API requests  
 
 
 <a name="KnownIssues"></a>
