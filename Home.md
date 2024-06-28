@@ -152,7 +152,10 @@ and the 3 new rules with integer (since Security Analyzer v1.0.12-funcrel) :
 
 ## Version 1.0.0 Release Notes
 * Initial publication
-* Define database target methods for 2 classes of Quarkus Hibernate ORM with Panache library.       
+* Define database target methods for 2 classes of Quarkus Hibernate ORM with Panache library. 
+
+## Version 1.0.1 Release Notes
+* Fixed an issue in .blackbox.xml file loading in release 1.0.0   
    
 
 
