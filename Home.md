@@ -117,7 +117,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 <a name="expect"></a>
 # What results can you expect?
 
-Dataflow analysis will be enabled correctly for JEE and .Net applications using Jackcess clients to interact with MS Access.   
+Dataflow analysis will be enabled correctly for JEE applications using Quarkus Hibernate ORM with Panache.   
 As a consequence, you may get flaws found in the SecurityAnalyzer log for `Avoid SQL injection`,  `Avoid second order SQL injection` & `Avoid SQL injection through API requests`, and violations displayed in the Dashboard, as follow:     
 
 TOBE :  add a screen-shot of Dashboard (violation test case)    
@@ -130,7 +130,10 @@ none defined, but the set of SQL injection rules will be further **enabled** tha
 7742 - Avoid SQL injection  
 8420 - Avoid second order SQL injection  
 8490 - Avoid SQL injection through API requests  
-+ 3 new rules with integer   ... 
++ the 3 new rules with integer (since Security Analyzer v1.0.12-funcrel) :   
+1025058 - Avoid numeric user inputs in SQL queries  
+1025060 - Avoid second order numeric user inputs in SQL queries  
+1025062 - Avoid numeric user inputs in SQL queries through API requests  
 
 
 <a name="KnownIssues"></a>
